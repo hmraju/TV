@@ -1,84 +1,32 @@
 #EXTM3U
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="AamarBangla.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Amaar_Bangla.png" ,Aamar Bangla
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amarbanglatv.stream/playlist.m3u8?st=9tX-9EQfvCzFUypGdolmrA&e=1798596633&n=86.106
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="Amar Digital TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/amar_digital_tv.png" ,Amar Digital TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amardigital.stream/playlist.m3u8?st=wKCb33GgcgCXB4sDtVcjaA&e=1798596560&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,ANANDA TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/playlist.m3u8?st=IkFK5WhucjrkmNGgI-cRag&e=1798593173&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,ASIAN TV HD
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/asian-test-sample-ok-d.stream/playlist.m3u8?st=zQD3TQoeozCxR6u0NPzQNg&e=1798591624&n=86.106
+#EXTINF:0 group-title="1. BANGLA" ,AKASH AATH
+https://cdn.pishow.tv/ott/live/969/969_1.m3u8
 #EXTINF:0 group-title="1. BANGLA" ,ATN BANGLA HD
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/playlist.m3u8?st=u3d27RCbCasBbV0jFETcpw&e=1798592835&n=86.106
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="atnbangla.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/atn_bangla_uk.png" ,ATN Bangla UK
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
-#EXTINF:0 group-title="1. BANGLA" tvg-logo="https://www.jagobd.com/wp-content/uploads/2017/01/atnbanglauk11-155x158.webp" ,ATN BANGLA UK
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8?st=XfqBp8uokrJur8sckVwLaw&e=1798596008&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,ATN NEWS
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnws-sg.stream/playlist.m3u8?st=IdRGGO-BNLNVdy912D_oOQ&e=1798592242&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,AYNA TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/playlist.m3u8?st=Ifzlg53qlwVoG8ySA9wlpg&e=1798597442&n=86.106
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="AzanTV.ca" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/azan_tv.png" ,Azan TV
-https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,AZAN TV CANADA
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/azantv.stream/tracks-v1a1/mono.m3u8
+https://tvsen5.aynaott.com/xftySRGEbmGTSB/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="BanglaPlusHD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b-prime-bangla.png" ,B Prime Bangla
 https://ranacable.duckdns.org/Bprimebangla/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="BanglaPlusHD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bangla_plus_hd.png" ,Bangla+ HD
 https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,BANGLADESH TELEVISITION
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvnational1.stream/playlist.m3u8?st=hU-rEvBcyCXBV2jXrYH3MA&e=1798593011&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,BANGLAR KONTHO 24
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglarkontho.stream/playlist.m3u8?st=m29liQZaTaS9ld2rBqvVSw&e=1798597831&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,Biswa-Bangla HD
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8?st=MFvKqklID2kjYP-qiQeO1A&e=1798597308&n=86.106
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="BoishakhiTV.bd@SD" ,Boishakhi TV
 https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,BOISHAKHI TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/boishakhitv-org.stream/playlist.m3u8?st=RXB-JWdaaTSB00WwuA_sxA&e=1798592865&n=86.106
 #EXTINF:0 group-title="1. BANGLA" ,BTV NEWS
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvbd-office-sg.stream/playlist.m3u8?st=O-FgnVKGyJ4z895Lb8we6A&e=1798592328&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,CB24 TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cb24.stream/playlist.m3u8?st=5YuROeaxQAeeIh2mxHmbrQ&e=1798592503&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,CGTN
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cgtn.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="Channel1.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_channel_1.png" ,Channel 1 4K
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8?st=KMGkmRFqQm5p5-p1OQXxAA&e=1798597568&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,CHANNEL 16
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/playlist.m3u8?st=6iBwuKAk7UE8obLrEXMwWA&e=1798597689&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,CHANNEL 24 HD
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jamuna-test-sample-ok.stream/playlist.m3u8?st=ndjvTFQEZyzcbPO3V0z12Q&e=1798591876&n=86.106
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="Channel52" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_52.png" ,Channel 52
-http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,Channel 52
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel24-sg-e8e.stream/tracks-v1/mono.m3u8
+https://nkafmbewiff.gpcdn.net/tile_2/1080p.m3u8
 #EXTINF:0 group-title="1. BANGLA" ,Channel 9
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel9hd.stream/tracks-v1a1/mono.m3u8
+https://nkafmbewiff.gpcdn.net/tile_7/1080p.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="CHANNEL9.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_9_hd.svg" ,Channel 9 HD
 https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8
 #EXTINF:0 group-title="1. BANGLA" ,CHANNEL I
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/playlist.m3u8?st=zlNHgg1nkBGO_-UT8aBNVw&e=1798592797&n=86.106
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="ChannelS.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_s.png" ,Channel S
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8?st=OjYtCcP7xWl6BuI3MmucAw&e=1798593814&n=86.106
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="ChannelS.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_s.png" ,Channel S UK
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/playlist.m3u8?st=KIh_U_U2LVZF270SK3wPmg&e=1798595880&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,DBC NEWS
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/playlist.m3u8?st=a-RlgfRgduaJyCeRdLpK2w&e=1798592287&n=86.106
+https://nkafmbewiff.gpcdn.net/tile_5/1080p.m3u8
+#EXTINF:0 group-title="1. BANGLA" ,COLORS BANGLA HD
+https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="DDBangla.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dd_bangla.png" ,DD Bangla
 http://103.175.73.12:8080/live/197/197_0.m3u8
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="deentv.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/deen_tv_bangla.png" ,Deen TV Bangla
-https://app.ncare.live/live-orgin/deentv.stream/playlist.m3u8
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="deeptotv.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/deepto_tv_hd.png" ,Deepto TV HD
-https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-logo="https://i.ibb.co/kqF2kdy/20240826-230650.png" ,DEEPTO TV HD
 https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
+#EXTINF:-1 group-title="1. BANGLA" tvg-id="deeptotv.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/deepto_tv_hd.png" ,Deepto TV HD
+https://nkafmbewiff.gpcdn.net/tile_6/1080p.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="banglatv.bd" tvg-logo="https://yt3.googleusercontent.com/3JlJn-DN-H_pvVPOQKSYztOEM5BpeMBrP73UYWwsAKATSgIkfiGuMDNXgVAds5lfY6227t0g8g=s900-c-k-c0x00ffffff-no-rj" ,Desh Bangla Tv
 https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,DESH TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/playlist.m3u8?st=T7mH9rbtsGXd3ZdR5EHcTg&e=1798594063&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,Deshe Bideshe
-https://www.jagobd.com/wp-content/uploads/2017/01/atnbanglauk11-155x158.webp
-#EXTINF:0 group-title="1. BANGLA" tvg-logo="https://pbs.twimg.com/profile_images/739539785304281088/zMwNO936_400x400.jpg" ,DesheBideshe
-https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="deshitv.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/deshi_tv.png" ,Deshi TV
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-logo="https://www.deshitv.com/images//bangla_logo/DeshTV24-BanglaLogo.png" ,Deshi Tv
@@ -89,358 +37,104 @@ https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
 https://livestream.unlimitedcdn.com/agm-dc/desi-channel/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="JooMusic.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dhoom_music_bangla.png" ,Dhoom Music Bangla
 http://103.175.73.12:8080/live/378/378_0.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,Discover Pakistan TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/discoverpakistan.stream/playlist.m3u8?st=4Ut89LLAUbZan8twUlbuvg&e=1798597009&n=86.106
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="custom.doyeltv" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/doyel_tv.png" ,Doyel TV
 https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
 #EXTINF:0 group-title="1. BANGLA" ,DRAMA 24
 https://vods2.aynaott.com/gseriesDrama/index.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="EkattorTV.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_ekattor_tv.png" ,Ekattor TV
 https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,EKATTOR TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekattor.stream/playlist.m3u8?st=0sElK6i3VcCnR5Dl88AOGg&e=1798592452&n=86.106
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="EkhonTV.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_ekhon_tv.png" ,Ekhon TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/playlist.m3u8?st=rKhF-1QdxsvE13c2_4UwdQ&e=1798592570&n=86.106
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="ekushey.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ekushey_tv.png" ,Ekushey TV
 http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="EkusheyTV.bd@SD" ,Ekushey TV (480p)
 https://ekusheyserver.com/etvlivesn.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-logo="https://i.ibb.co/zPFbF67/20240826-230349.png" ,EKUSHEY TV HD
 http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="GaziTV.bd@SD" ,Gazi TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8?st=OjYtCcP7xWl6BuI3MmucAw&e=1798593814&n=86.106
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="GLOBALTV.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/global_television_bd.png" ,Global TV HD
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="IndependentTV.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_independent_television.png" ,Independent Television
-http://premiumtvs.space/live/YqXTywueEV/damp2purchase/423.ts
-#EXTINF:0 group-title="1. BANGLA" ,INDEPENDENT TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/independent-8-org.stream/playlist.m3u8?st=ObmxCpup7x8wh_nSQhgi2w&e=1798592107&n=86.106
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="IONTV.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ion_logo.svg/960px-Ion_logo.svg.png" ,iON TV
-https://app.ncare.live/live-orgin/iontvuk.stream/playlist.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,ION TV UK
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/iontvuk.stream/playlist.m3u8?st=t6pzGbTOI-Ls5izBinI7zQ&e=1798596188&n=86.106
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="IqraBangla.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/iqra_bangla.png" ,Iqra Bangla
 https://cd198.anystream.uk:9092/iqapp/iq53la/chunks.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="IslamChannel.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/islam_tv.png" ,Islam Channel UK
 https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="IslamicTV.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/islamic_tv.png" ,Islamic TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/playlist.m3u8?st=KIh_U_U2LVZF270SK3wPmg&e=1798595880&n=86.106
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="JagoNews24.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_jago_news_24.webp" ,Jago News 24
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/playlist.m3u8?st=rKhF-1QdxsvE13c2_4UwdQ&e=1798592570&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,JAMUNA TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jamuna-test-sample-ok.stream/playlist.m3u8?st=ndjvTFQEZyzcbPO3V0z12Q&e=1798591876&n=86.106
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="KhushbooBangla.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/khushboo_bangla.png" ,Khushboo Bangla
 https://cdn.pishow.tv/ott/live/1473/master.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,MADINA CHANNEL BANGLA
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madanitvbangla.stream1/playlist.m3u8?st=KpLEF2hHV0pnkfInkg5jlA&e=1798595691&n=86.106
+#EXTINF:0 group-title="1. BANGLA" ,KHUSHBOO BANGLA
+https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="1. BANGLA" ,MAASRANGA TV HD
+https://nkafmbewiff.gpcdn.net/tile_4/1080p.m3u8
+#EXTINF:0 group-title="1. BANGLA" ,MADANI CHANNEL BANGLA
+https://tvsen3.aynaott.com/z24qLsqV/tracks-v1/mono.ts.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="MatribhumiTV.bd@HD" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi-170x170.webp" ,Matribhumi TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/playlist.m3u8?st=6G9pICWf76GhmAbTYbSjlA&e=1798597356&n=86.106
+http://live.playmax.live/matribhumi/index.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-logo="https://i.imgur.com/gTnzXlx.png" ,Me Tv
 https://iptvbd.live/metv1080/1080.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,MOHONA TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mohonatv.stream/playlist.m3u8?st=XKXb_RpuFZ1_972h62ljfg&e=1798593211&n=86.106
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="MonBangla.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mon_bangla.png" ,Mon Bangla
 http://115.187.41.216:8080/hls/montvbangla/2_1/index.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-logo="https://images.toffeelive.com/images/program/12282/logo/240x240/mobile_logo_671378001663674667.png" ,MOVIE BANGLA
 http://alvetv.com/moviebanglatv/8080/index.m3u8
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="MovieBangla.bd@SD" ,Movie Bangla
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/moviebanglalink2.stream/playlist.m3u8?st=pfWh9SiCLTjeyDvNJn09Wg&e=1798594177&n=86.106
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="MovieBanglaTV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movie_bangla_tv.png" ,Movie Bangla TV
-http://alvetv.com/moviebanglatv/8080/index.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,MUSIC BANGLA
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8?st=K9Utyo9m5LZFLFL7T8AStQ&e=1798594407&n=86.106
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="mytv.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/my_tv_hd.png" ,My TV HD
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/playlist.m3u8?st=1raQduq6LuJwA9H3DjPybA&e=1798593316&n=86.106
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="nagoriktv.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nagorik_hd.svg" ,Nagorik HD
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/3802.ts
+#EXTINF:0 group-title="1. BANGLA" ,NAN TV
+https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="News21BanglaTV.bd@SD" ,News 21 Bangla TV
 http://103.190.133.68:1935/news21live/live/playlist.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,NEWS 24 HD
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/news24local.stream/playlist.m3u8?st=38eur7uM_1yGUTn_X_QRMw&e=1798592370&n=86.106
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="NEXUSTV.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nexus_tv_hd.png" ,Nexus TV HD
 https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,NEXUS TV HD
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nexustv.stream/playlist.m3u8?st=ak5Khr7JhdLolcMlwDlfTw&e=1798593760&n=86.106
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="NK TV Bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nk_tv_bangla.png" ,NK TV Bangla
 https://cdn.pishow.tv/ott/live/10012/master.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,NRB BANGLA
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nrb-eu.stream/playlist.m3u8?st=btlsvUEzHHemxwpxtscNxQ&e=1798596140&n=86.106
-#EXTINF:0 group-title="1. BANGLA" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/02/ntveurope-155x158.webp" ,NTV EUROPE
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8?st=J-HWuceE8ysnhdaXxuLIIA&e=1798595955&n=86.106
+#EXTINF:-1 group-title="1. BANGLA" ,NTV HD
+https://tvsen5.aynaott.com/xV4jEfdbtuSTRB/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="OrangeBanglaTV.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/orange_bangla_tv.png" ,Orange Bangla TV
 https://cdn.pishow.tv/ott/live/1499/master.m3u8
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="PeaceTVBangla.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/peace_tv_bangla.png" ,Peace TV Bangla
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/index.m3u8
-#EXTINF:-1 group-title="1. BANGLA" ,PEACE TV BANGLA
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/playlist.m3u8?st=Ru8URAvoxsNXIDY-xSq0Ww&e=1798595745&n=86.106
-#EXTINF:0 group-title="1. BANGLA" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/08/Prime-Tv-Jagobd-170x170.webp" ,PRIME TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/playlist.m3u8?st=owigxGnPhnzW9yFueiodOQ&e=1798597606&n=86.106
 #EXTINF:-1 group-title="1. BANGLA" tvg-logo="https://i.imgur.com/Nbw3bKO.png" ,Probashi Tv
-http://158.69.24.53:8080/probashi_tv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="1. BANGLA" tvg-id="PROBASHITV.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/probashi_tv.png" ,Probashi TV
 http://158.69.24.53:8080/probashi_tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="Rajdhani TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/rajdhani_tv.png" ,Rajdhani TV
 https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="RajdhaniTV.bd@SD" ,Rajdhani TV (1080p)
 https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,RANA CABLE MUSIC
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacablemusic.stream/playlist.m3u8?st=rWqF1NM313dd_sasbYDvnw&e=1798596717&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,RANA CABLE TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacabletv.stream/playlist.m3u8?st=epaiJ9qrlZTzn5v5fgCBRw&e=1798596758&n=86.106
 #EXTINF:0 group-title="1. BANGLA" ,RTV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/playlist.m3u8?st=UCKE7R4po_a7ZHx7cquMsg&e=1798593063&n=86.106
+https://tvsen5.aynaott.com/ba47dHpDk3dyjn/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="ruposhibangla.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ruposhi_bangla.png" ,Ruposhi Bangla
 http://103.175.73.12:8080/live/664/664_0.m3u8
 #EXTINF:0 group-title="1. BANGLA" ,SA TV HD
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8?st=9P5GTi1_sefCW1YCVlRRHA&e=1798593150&n=86.106
+https://nkafmbewiff.gpcdn.net/tile_3/1080p.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="SalamBangla.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/salam_bangla.png" ,Salam Bangla
 http://115.187.41.216:8080/hls/salambangla/index.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="SanandaBangladesh.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sananda_bangladesh.png" ,Sananda TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/sanandatv.stream/playlist.m3u8?st=jLQew1f-MSi0ssO2u890QA&e=1798596593&n=86.106
+https://live.sanandatelevision.in/sananda/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="sangeetbangla.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sangeet_bangla.png" ,Sangeet Bangla
 http://103.175.73.12:8080/live/379/379_0.m3u8
-#EXTINF:0 group-title="1. BANGLA" tvg-logo="https://www.jagobd.com/wp-content/uploads/2025/09/shikortv1-170x170.webp" ,Shikor TV Canada
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/shikortv.stream/playlist.m3u8?st=Du-RJe8KYpfvEXtI4FB5Nw&e=1798596492&n=86.106
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="SomoyNews.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_somoy_news.png" ,Somoy News
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts
-#EXTINF:0 group-title="1. BANGLA" ,SOMOY NEWS
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/somoyt000011226615544544.stream/playlist.m3u8?st=PYVawjcsLTJFjmmEbm6l7Q&e=1798592175&n=86.106
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="SonarBangla.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonar_bangla.png" ,Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="custom.sonic.bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png" ,Sonic Bangla
 https://iptvcable.netlify.app/Altogether-007/Cartoon/SONIC.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="sonyaathhd.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_aath_hd.png" ,Sony Aath HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
+#EXTINF:0 group-title="1. BANGLA" ,SPONDON
+https://mumt05.tangotv.in/87NeALx2SPONDON/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="starjalsha.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_jalsha_hd_ads_only.png" ,Star Jalsha HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-#EXTINF:0 group-title="1. BANGLA" ,STAR NEWS
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/playlist.m3u8?st=KI7y6j4fKGQtK13ULBQlwg&e=1798592716&n=86.106
 #EXTINF:0 group-title="1. BANGLA" ,T SPORTS HD
 http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
+#EXTINF:0 group-title="1. BANGLA" ,T SPORTS HD
+https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 group-title="1. BANGLA" ,TBN 24
 http://cdn01.palki.tv/live/TBN24-M/index.m3u8
+#EXTINF:0 group-title="1. BANGLA" ,THIKANA TV
+https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/chunklist_w2073947727.m3u8
 #EXTINF:0 group-title="1. BANGLA" ,THIKANA TV
 https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 #EXTINF:0 group-title="1. BANGLA" ,Time Television
 https://cdn.streamcast.xyz/timetv/index.m3u8
 #EXTINF:-1 group-title="1. BANGLA" tvg-id="custom.bdix.travelxp-bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/travelxp_bangla.png" ,Travel XP Bangla
 http://premiumtvs.space/live/YqXTywueEV/damp2purchase/20622.ts
-#EXTINF:0 group-title="1. BANGLA" ,TV ONE UK
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tvoneuksni.stream/playlist.m3u8?st=s7aJQiV2KaWqp1qdY-0IVg&e=1798596400&n=86.106
-#EXTINF:-1 group-title="1. BANGLA" tvg-logo="https://www.jagobd.com/wp-content/uploads/2017/01/varendro-tv-155x158.webp" ,Varendra TV
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/varendratv.stream/playlist.m3u8?st=veySXQO0LBUJOT2p-lhysQ&e=1798597100&n=86.106
-#EXTINF:0 group-title="1. BANGLA" ,VISION HD
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/visionhd.stream/playlist.m3u8?st=ZIUAwVaKRYo-lixrBZxTTQ&e=1798597875&n=86.106
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="1Mus" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/other_1mus.jpg" ,1Mus
-http://hz1.teleport.cc/HLS/HD.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="247BoxTV.ir" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/247_box_tv.png" ,247 Box TV
-https://hls.247box.live/hls/stream.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="custom.30amusic" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/30a_music.png" ,30A Music
-https://30a-tv.com/music.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="4Music.fr@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/4_music.png" ,4 Music
-https://musichls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="4KTravel" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/4k_travel.png" ,4K Travel TV
-https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="MPlus.sa" tvg-logo="https://www.parsatv.com/index_files/channels/4u.png" ,4U Family
-https://familyhls.4utv.live/hls/stream.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="8XM.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/8xm.png" ,8XM
-https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="9XJalwa.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/9x_jalwa.png" ,9X Jalwa
-https://fta.ektv.in/live/161/master.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="9XM.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/9xm.png" ,9XM
-http://103.175.73.12:8080/live/155/155_0.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="APlus.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/a_plus.png" ,A Plus
-https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="A SPOR" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/a_spor.png" ,A Spor
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="A2iMusic.sn@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/a2i_music.png" ,A2i Music
-https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="AfarinTV.iq@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_afarin_tv.png" ,Afarin TV
-https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="AFNTV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ar_afn_tv.png" ,AFN TV
-https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="AfraFilm.ir@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/afra_film.png" ,Afra Film
-https://afrafhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Africa24English.fr" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/africa_24_english.png" ,Africa 24 English
-https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Afrobeats" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/other_afrobeats.jpg" ,Afrobeats
-http://stream.ecable.tv/afrobeats/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="AfroLandTV.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/afrolandtv.png" ,AfroLandTV
-https://alt-al.otteravision.com/alt/al/al.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="AlQuranAlKareemTV.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/al_quran_al_kareem_tv.png" ,Al Quran Al Kareem TV
-http://m.live.net.sa:1935/live/quran/gmswf.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="AlSunnahAlNabawiyah.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/al_sunnah_al_nabawiyah.png" ,Al Sunnah Al Nabawiyah TV
-http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="AlAtabaQuran.iq" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/alquran_iraq.png" ,Al-Ataba Al-Alawiya Quran TV
-https://ktvlive.online/stream/hls/ch1.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="AlMahdiTV.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/al_mahditv.png" ,Al-Mahdi TV
-https://iptv.almahditv.com/almahditv/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="AMCTriller" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/best_thriller_tv.png" ,AMC Thriller
-https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="AMCTV.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/amc_tv.png" ,AMC TV
-https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="AnmolTV.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/anmol_tv.png" ,Anmol TV
-http://103.175.73.12:8080/live/256/256_0.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Arena4.hu@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/arena4.png" ,Arena4
-http://88.212.7.14/live/arena4/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Arirang.kr" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/arirang.png" ,Arirang
-https://dash3.antik.sk/live/test_arirang/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="ARTFLIXMovieClassics.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/artflix_movie_classics.png" ,Artflix Movie Classics
-https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="ARYDigital.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ary_digital.png" ,ARY Digital
-https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="ARYNews.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ary_news.webp" ,ARY News
-https://arynewsm.aryzap.com/v1/0183ea205add0b8ed5941a38bc6f/018ad63928611ea50695040da296/main.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="ARYQTV.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ary_qtv.png" ,ARY QTV
-https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/ARYQTVH264_720p.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="AS3SportTV.ve@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/as3_sport_tv.png" ,AS3 Sport TV
-https://streamtv.as3sport.online:3394/hybrid/play.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="ATNSamachar.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/atn_samachar.png" ,ATN Samachar
-https://newsliveindia.com:4433/atn/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="AwaazIndiaTV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnbc_awaaz.png" ,Awaaz India TV
-http://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="AXNMovies.pt" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/axn_movies.png" ,AXN Movies
-http://50.7.120.34:8080/AXN_BLACK/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="M-Sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/aym_sports.png" ,AYM Sports
-https://aym-as.otteravision.com/aym/as/as_1080p.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="B4UBhojpuri.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/b4u_bhojpuri.png" ,B4U Bhojpuri
-https://fta.ektv.in/live/174/master.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="B4UKadak.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/b4u_kadak.png" ,B4U Kadak
-http://103.175.73.12:8080/live/44/44_0.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="B4UMovies.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/b4u_movies.png" ,B4U Movies
-https://fta.ektv.in/live/43/43_0.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="B4UMusic.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/b4u_music.png" ,B4U Music
-http://103.175.73.12:8080/live/157/157_0.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="BahrainQuran.bh" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bahrain_quran.png" ,Bahrain Quran TV
-https://5c7b683162943.streamlock.net:443/live/ngrp:bahrainquran_all/chunklist_w1461721754_b978000.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="BollywoodClassic.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bollywood_classic.png" ,Bollywood Classic
-https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="BollywoodHD.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bollywood_hd.png" ,Bollywood HD
-http://185.121.1.163:8083/Bollywood/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="BollywoodMasala.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bollywood_masala.png" ,Bollywood Masala
-https://sofast-lg.vgcdn.net/sofastplayout/751631cf-7a0d-356e-676e-b84cfec03391_0_HLS/manifest.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Mango.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bollywood_movies.png" ,Bollywood Movies
-https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Bollywood OLD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bollywood_old.png" ,Bollywood OLD
-https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="BratTV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_brat_tv.png" ,Brat TV
-https://brat-samsung-us.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Bravo.intl" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bravo.png" ,Bravo
-http://41.205.93.154/BRAVO/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CartoonNetworkAsia.sg@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" ,Cartoon Network Asia
-https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CartoonNetworkCEE.uk@Hungary" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" ,Cartoon Network CEE
-http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CartoonNetworkCEE.uk@Ukraine" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" ,Cartoon Network CEE Ukraine
-http://45.132.87.69:8080/cartoon_network/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CartoonNetwork.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" ,Cartoon Network Latin
-http://45.228.234.30:16000/play/a006/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Add_CARTOON-TV" tvg-logo="https://daeol6gzwg16.cloudfront.net/lg/cartoon-tv/logo/Cartoon classics-tv-400x200.png" ,CARTOON-TV
-https://streams2.sofast.tv/ptnr-lg/title-CARTOON_TV_LG/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d560fb51-529a-4ccc-94bf-01cfb10a1996/manifest.m3u8?
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Cartoonito.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito.png" ,Cartoonito
-http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CartoonitoCEE.uk@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito_cee.png" ,Cartoonito CEE
-http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Cartoonito.it" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito.png" ,Cartoonito Italy
-https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Cartoonito.la" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito.png" ,Cartoonito Latin America
-http://45.228.234.30:16000/play/a00h/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="ChinaTravel.cn" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/china_travel.png" ,China Travel
-https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CINEMAXEAST" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cinemax_east.png" ,Cinemax East
-http://45.228.234.30:16000/play/a027/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="cinemax_moremax.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cinemax_moremax.png" ,Cinemax MoreMax
-http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Cinemax.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cinemax_west.svg" ,Cinemax West
-http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Cinevault80s.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cinevault_80s.png" ,Cinevault 80s
-https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CinevaultMurder.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cinevault_80s.png" ,Cinevault Murder and Mayhem
-https://gsn-cinevault-70s-2-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CinevaultWesterns.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cinevault_80s.png" ,Cinevault Westerns
-https://gsn-cinevault-westerns-2-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="ClaroSports.mx@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/claro_sports.png" ,Claro Sports
-http://45.171.64.30:6060/play/a00w/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="30A TV Classic Movies" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/artflix_movie_classics.png" ,Classic Movies
-https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CMCTV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hr_cmc_tv.png" ,CMC TV
-https://stream.cmctv.hr:49998/cmc/live.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CMCUSACountryMusicChannel.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cmcusa_country_music_channel.png" ,CMC-USA Country Music Channel
-https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CMT.us@East" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cmt.png" ,CMT
-http://23.237.104.106:8080/USA_CMT/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CNAInternational.sg" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cna_international.png" ,CNA International
-https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CNAOriginals.sg@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cna_originals.png" ,CNA Originals
-https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CNBC.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnbc.png" ,CNBC
-https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CNNInternational.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnn_international.png" ,CNN International
-https://mediapackage-ptcn-source.fullscreen.nz/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CNNInternational.eu" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnn_international.png" ,CNN International (Europe)
-https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CNNNews18" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnn_international.png" ,CNN News18
-https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="ColorsCineplexBollywood.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_cineplex_bollywood.png" ,Colors Cineplex Bollywood
-http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="ColorsCineplexSuperhits.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_cineplex_superhits.png" ,Colors Cineplex Superhits
-http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="COLORS.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_hd.png" ,Colors HD
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=http:%2F%2Fmaxotts.maxdigitaltv.com%2Fx-media%2FC45%2Fmaster.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="COLORSINFINITYHD.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_infinity_hd.png" ,Colors Infinity HD
-http://103.175.73.12:8080/live/29/29_0.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="ColorsRishteyAmericas.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_rishtey.png" ,Colors Rishtey
-http://163.61.226.31:9981/stream/channelid/297962113?profile=pass
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="ColourBlind.intl" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colour_blind.png" ,Colour Blind
-https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7e58f6fd-62bc-49bc-9ec6-2766ed521743/manifest.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Cowboy Movie Channel" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png" ,Cowboy Movie Channel
-https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4434fd47-6d46-43e9-b132-fab122edc732/manifest.m3u8?ads.channel=6593&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=MOVIES&ads.channel_name=CowboyMovieChannel&ads.language=ENG&ads.user=0
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Crime & Justice" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/crime_and_justice.png" ,Crime & Justice
-https://d1vsdt3c2xcxl2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h309rib7av3rk/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CrimePlusInvestigation" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/crime_plus_investigation.png" ,Crime + Investigation
-http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Crime Scene TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/crime_scene_tv.png" ,Crime Scene TV
-https://d1si3n1st4nkgb.cloudfront.net/10502/89001003/hls/master.m3u8?ads.xumo_channelId=89001003&ads.xumo_streamId=89001003&ads.caid=Indigenius&ads.csid=samsungtvplus_in_indigeniuscrimescenetv_ssai&ads.sfid=&ads.afid=Indigenius&ads.xumo_platform=samsung&ads._fw_is_lat=%7BTARGETOPT%7D&ads._fw_us_privacy=1---&ads._fw_coppa=0&ads._fw_did=%7BPSID%7D&ads._fw_content_category=IAB1-7&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=samsung&ads._fw_gdpr=1&ads._fw_gdpr_consent=%7BTC_STRING%7D&ads._fw_h_x_country=IN&ads.appVersion=&ads.appName=%7BAPP_NAME%7D&ads.xumo_contentId=1101&ads.xumo_contentName=Indigenius&ads.xumo_providerId=1101&ads.xumo_providerName=Indigenius&ads.xumo_adsystem=mediatailor&ads.xumo_channelName=indigeniuscrimescenetv_in&ads.tpcl=MIDROLL&ads._fw_app_store_url=%7BAPP_DOMAIN%7D
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="CTSport.cz@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ct_sport.png" ,CT Sport
-http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="DANGAL2" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dangal_2.png" ,DANGAL 2
-http://103.175.73.12:8080/live/18/18_0.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="DangalTV.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dangal_tv.png" ,Dangal TV
-https://fta.ektv.in/live/17/master.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="DiscoveryChannel" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/discovery_channel.png" ,Discovery Channel
-http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="DiscoveryKids.la" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/discovery_kids.png" ,Discovery Kids Latin America
-http://38.224.231.176:8000/play/a01j/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="DisneyChannel" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel.png" ,Disney Channel
-http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="disneychannel.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel_east.png" ,Disney Channel East
-http://45.228.234.30:16000/play/a01u/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="DisneyChannelHD.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel_hd_hindi.png" ,Disney Channel HD Hindi
-https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="DisneyJunior.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_junior.png" ,Disney Junior
-http://88.212.15.50/live/test_disney_junior/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="DisneyXD.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_xd.png" ,Disney XD
-http://185.227.34.179:8080/disney-xd/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="ATV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/atv.png" ,Divya TV
-https://vg-pitaaratvlive.akamaized.net/v1/vglive-sk-906482/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="DocuBox.nl@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/docubox.png" ,DocuBox
-https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="DocumentaryPlus" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/documentary_plus_international.png" ,Documentary+ USA
-https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="DottoTV.ro@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dotto_tv.png" ,Dotto TV
-https://live.dottotv.ro/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="DesiChannel" tvg-logo="https://www.parsatv.com/index_files/channels/dovechannel.png" ,Dove Channel
-https://linear-896.frequency.stream/dist/xumo/896/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="DSports1.sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dsports_1.png" ,DSports 1
-http://190.117.20.37:8000/play/a08d/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="E24.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/e24.png" ,E24
-http://103.175.73.12:8080/live/159/159_0.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="EBSKids.kr@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ebs_kids.png" ,EBS Kids
-https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="1. BANGLA" tvg-id="UBangla.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/U_Bangla.png" ,U Bangla
+https://stream.ottlive.co.in/ubangla/index.m3u8
+#EXTINF:0 group-title="1. BANGLA" ,U BANGLA
+https://stream.ottlive.co.in/ubangla/tracks-v1a1/mono.m3u8
+#EXTINF:0 group-title="1. BANGLA" ,ZEE BANGLA HD
+https://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="EmanChannel.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/eman_channel.jpg" ,Eman Channel
 https://cd198.anystream.uk:9092/web/emnhdweb/chunks.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="FX2" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_fx2.png" ,EN | FX2
-https://toonixhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="EuronewsEnglish.fr" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/euronews.png" ,Euronews English
 https://a-cdn.klowdtv.com/live3/euronews_720p/playlist.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="FashionBox.nl@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fashionbox.png" ,FashionBox
@@ -451,76 +145,10 @@ http://88.212.7.14/live/film4_hun/index.m3u8
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="FUTV.sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/futv.png" ,FUTV
 http://45.5.118.152:8000/play/a063/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Goldmines.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/goldmines_action.png" ,Goldmines
-https://fta.ektv.in/live/53/53_0.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="GoldminesAction.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/goldmines_action.png" ,Goldmines Action
-https://fta.ektv.in/live/584/master.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="GoldminesBollywood.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/goldmines_bollywood.png" ,Goldmines Bollywood
-http://103.175.73.12:8080/live/52/52_0.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="GoldminesMovies.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/goldmines_action.png" ,Goldmines Movies
-http://103.175.73.12:8080/live/51/51_0.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="GrandCinema" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png" ,Grand Cinema
-https://gcinemahls.wns.live/hls/stream.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="GravitasMovies.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/gravitas_movies.png" ,Gravitas Movies
-https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="GREATmovies.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/great_movies.png" ,GREAT! Movies
-https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Great! romance" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png" ,GREAT! Romance
-https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="GrjngoWesternMovies.de" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/grjngo_western_movies.png" ,Grjngo Western Movies
-https://amogonetworx-grjngo-2-eu.plex.wurl.tv/2000.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="GROOVE" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_groove.jpg" ,GROOVE
-http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="HallmarkMystery.us@East" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hallmark_mystery.png" ,Hallmark Mystery
-http://41.205.93.154/HALLMARK/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="HBCUGOSports.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbcugo_sports.png" ,HBCU-GO Sports
-https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="HBOHits.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_hits.png" ,HBO Hits
-http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="hbosignature.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_signature.png" ,HBO Signature
-http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="HBOAsia.sg" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica-mediano.png" ,HBO Sur ²
-http://45.188.229.33:8000/play/a12r/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="HBOPlusLatinAmerica.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_latin_america.svg" ,HBO+ Latin America
-https://streaming.onnethn.com/HBO/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="HiDost.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_hi_dost.png" ,Hi Dost!
-https://cdn.pishow.tv/ott/live/224/master.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="HindiHits.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_discovery_kids_hindi.jpg" ,Hindi Hits HD
-https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="GBBA2200005ZA" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/history_hit.jpg" ,History Hit
-https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="History Hunters" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/history_hunters.png" ,History Hunters
-https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="History TV18 HD Hindi" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/alone_by_history.png" ,History TV18 HD Hindi
-https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="History2.cz@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/history2.png" ,History2
-http://88.212.15.50/live/test_h2/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="BollywoodHD.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hollywood_hd.jpg" ,Hollywood HD
-http://iptv.prosto.tv:7000/ch50/video.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="HubSports1" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hub_sports_1.png" ,Hub Sports 1
-https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148158.ts
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="HubSports4" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hub_sports_4.png" ,Hub Sports 4
-https://rgkkw.live:443/live/1Aoen7elp5/IgMJ60tmAa/148161.ts
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="JooMusic.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/joo_music.png" ,Joo Music
-https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Kadak" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/kadak.png" ,Kadak
-https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="M-Sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/m_sports.png" ,M Sports
-https://cdn.rabta.stream/M-Sports/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="M1.ua@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/m1.png" ,M1
-http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="M2.ua@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/m2.png" ,M2
-http://88.212.7.14/live/m2_hun/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="M20Music" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_m20_music.png" ,M20 Music
-https://streamcdne2-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/chunklist_b1064000.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="M4Sport.hu@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/m4_sport.png" ,M4 Sport
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="MadeInHollywood.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png" ,Made in Hollywood
 https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="MedinaLive.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/medina_live.png" ,Madinah Live
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/playlist.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="MakkahLive.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/makkah_live.png" ,Makkah Live
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/playlist.m3u8?st=Ru8URAvoxsNXIDY-xSq0Ww&e=1798595745&n=86.106
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="MakkahTV.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/makkah_tv.png" ,Makkah TV
 https://media2.streambrothers.com:1936/8122/8122/chunklist_w1247854077.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="ManoranjanGrand" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/manoranjan_grand.png" ,Manoranjan Grand
@@ -537,8 +165,6 @@ https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="MBCBollywood" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mbc_bollywood.png" ,MBC Bollywood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="Metv" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/me_tv.png" ,Me TV
-http://103.175.242.10:8080/metv/index.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="MN" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png" ,MN+
 https://cdn4.skygo.mn/live/disk1/MNplus91/HLSv3-FTA/MNplus91.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="MoviesAction.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies_action.png" ,Movies Action
@@ -579,8 +205,6 @@ https://mytime-tcl.amagi.tv/playlist.m3u8
 https://mytime-tcl.amagi.tv/1080p-en-cc/index.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="MyTimeMovieNetworkEast.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png" ,MyTime Movie Network Brazil
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist360p.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="NickHDPlus.in@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nick_hd_plus.png" ,Nick HD+
-http://maxotts.maxdigitaltv.com/x-media/C186/master.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="NickJr.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nick_jr.png" ,Nick Jr.
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="NickJr.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_nick_jr_us_pluto_tv.png" ,Nick Jr. (Pluto TV)
@@ -661,8 +285,6 @@ https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
 https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="StarzEncoreAction.intl" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/star-action-720p.png" ,Star Action
 http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
-#EXTINF:-1 group-title="AFIF IPTV" tvg-id="StarGoldHD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_gold_hd.png" ,Star Gold HD
-http://maxotts.maxdigitaltv.com/x-media/C103/master.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="StarMaaMovies.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_maa_movies.png" ,Star Maa Movies
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="StarMovies.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_movies.png" ,Star Movies
@@ -717,6 +339,8 @@ http://103.175.73.12:8080/live/270/270_0.m3u8
 http://103.175.73.12:8080/live/271/271_0.m3u8
 #EXTINF:-1 group-title="AFIF IPTV" tvg-id="ZeeTV.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_tv.png" ,Zee TV
 https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
+#EXTINF:-1 group-title="DOCUMENTARY" tvg-id="4KTravel" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/4k_travel.png" ,4K Travel TV
+https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8
 #EXTINF:-1 group-title="DOCUMENTARY" ,ACCU WEATHER
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8?v=1
 #EXTINF:0 group-title="DOCUMENTARY" tvg-logo="https://www.sefiles.net/merchant/5511/images/site/logo_ae_300x80.png" ,Adventure Earth
@@ -727,10 +351,22 @@ https://denver1769.pages.dev/Discovery/animal_planet_hd_english.m3u8?v=1
 https://denver1769.pages.dev/Discovery/animal_planet_hd_english.m3u8
 #EXTINF:0 group-title="DOCUMENTARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/48/Logotipo_de_TV_Chile.svg" ,Chile Channel
 https://v2.tustreaming.cl/chilechannel/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="DOCUMENTARY" tvg-id="ChinaTravel.cn" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/china_travel.png" ,China Travel
+https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 #EXTINF:0 group-title="DOCUMENTARY" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/47/Discover_Pakistan_Logo.png" ,Discover Pakistan
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
+#EXTINF:-1 group-title="DOCUMENTARY" tvg-id="DiscoveryChannel" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/discovery_channel.png" ,Discovery Channel
+http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 #EXTINF:0 group-title="DOCUMENTARY" tvg-logo="https://www.fashionfinds.co.za/cdn/shop/files/FASION_FINDS_LOGO_COLOR_WITH_SHADOW.png?v=1704450284&width=600" ,Fashion Finds
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/medhigh.m3u8
+#EXTINF:-1 group-title="DOCUMENTARY" tvg-id="GBBA2200005ZA" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/history_hit.jpg" ,History Hit
+https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/playlist.m3u8
+#EXTINF:-1 group-title="DOCUMENTARY" tvg-id="History Hunters" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/history_hunters.png" ,History Hunters
+https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8
+#EXTINF:-1 group-title="DOCUMENTARY" tvg-id="History TV18 HD Hindi" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/alone_by_history.png" ,History TV18 HD Hindi
+https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 group-title="DOCUMENTARY" tvg-id="History2.cz@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/history2.png" ,History2
+http://88.212.15.50/live/test_h2/playlist.m3u8
 #EXTINF:0 group-title="DOCUMENTARY" tvg-logo="https://images.squarespace-cdn.com/content/v1/58d4460d725e25f7c643e3b3/e60edc64-fff2-4cd1-91d2-75691681cc2d/TheKitchen_Logo.png" ,In the Kitchen
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4us/medhigh.m3u8
 #EXTINF:0 group-title="DOCUMENTARY" ,Light Channel
@@ -757,14 +393,18 @@ https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
 https://travelxp-travelxp-1-nz.samsung.wurl.tv/playlist.m3u8
 #EXTINF:0 group-title="DOCUMENTARY" ,Travelxp (720p)
 https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
-#EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTMtMLeBVE7c53EhV6mE2qLnYOXyz_jz9Xiw&usqp=CAU" ,Wild Earth
-https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 #EXTINF:0 group-title="DOCUMENTARY" ,Wild Earth
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8
+#EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTMtMLeBVE7c53EhV6mE2qLnYOXyz_jz9Xiw&usqp=CAU" ,Wild Earth
+https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+#EXTINF:-1 group-title="ENGLISH" tvg-id="MPlus.sa" tvg-logo="https://www.parsatv.com/index_files/channels/4u.png" ,4U Family
+https://familyhls.4utv.live/hls/stream.m3u8
 #EXTINF:-1 group-title="ENGLISH" tvg-logo="https://raw.githubusercontent.com/subirkumarpaul/Logo/main/English%20Movies.jpeg" ,Action Hollywood Movies
 https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 #EXTINF:0 group-title="ENGLISH" ,Activa TV
 https://streamtv.mediasector.es/hls/activatv/index.m3u8
+#EXTINF:-1 group-title="ENGLISH" tvg-id="Africa24English.fr" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/africa_24_english.png" ,Africa 24 English
+https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8
 #EXTINF:0 group-title="ENGLISH" tvg-logo="https://i.pinimg.com/736x/16/96/5a/16965ad632bc23692c8c1a946bd15f2a.jpg" ,AVA FAMILY
 https://familyhls.avatv.live/hls/stream.m3u8
 #EXTINF:0 group-title="ENGLISH" ,AVA Family
@@ -775,6 +415,12 @@ https://avaserieshls.wns.live/hls/stream.m3u8
 https://avaserieshls.wns.live/hls/stream.m3u8
 #EXTINF:0 group-title="ENGLISH" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f0/Brat_TV_logo.png" ,Brat TV
 https://brat-samsung-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="ENGLISH" tvg-id="CMCTV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hr_cmc_tv.png" ,CMC TV
+https://stream.cmctv.hr:49998/cmc/live.m3u8
+#EXTINF:-1 group-title="ENGLISH" tvg-id="CMCUSACountryMusicChannel.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cmcusa_country_music_channel.png" ,CMC-USA Country Music Channel
+https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
+#EXTINF:-1 group-title="ENGLISH" tvg-id="CMT.us@East" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cmt.png" ,CMT
+http://23.237.104.106:8080/USA_CMT/index.m3u8
 #EXTINF:-1 group-title="ENGLISH" tvg-logo="https" ,Cricle
 https://circle-roku.amagi.tv/1080p-cc/index.m3u8
 #EXTINF:0 group-title="ENGLISH" ,ENGLISH TV
@@ -795,16 +441,24 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/4fe6ab07a13543d6bdb2ec63b3e2df44/in
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/db8d4eca72d64748a00d0631debf542d/index.m3u8
 #EXTINF:0 group-title="HINDI ENTERTAINMENT" tvg-logo="https://abzy.com/wp-content/uploads/2021/07/Abzy-Movies.png" ,Abzy Movies
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/db8d4eca72d64748a00d0631debf542d/index.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="AnmolTV.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/anmol_tv.png" ,Anmol TV
+http://103.175.73.12:8080/live/256/256_0.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="B4UBhojpuri.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/b4u_bhojpuri.png" ,B4U Bhojpuri
+https://fta.ektv.in/live/174/master.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="B4UKadak.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/b4u_kadak.png" ,B4U Kadak
+http://103.175.73.12:8080/live/44/44_0.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="B4UKadak.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png?lock=720x540" ,B4U Kadak (576p)
 https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="B4UMovies.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/b4u_movies.png" ,B4U Movies
+https://fta.ektv.in/live/43/43_0.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="B4UMovies.in@India" tvg-logo="https://i.imgur.com/M9kMFJl.png" ,B4U Movies (576p)
 https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="B4UMusic.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/b4u_music.png" ,B4U Music
+http://103.175.73.12:8080/live/157/157_0.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" ,Balle Balle
 https://mcncdndigital.com/balleballetv/index.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="BalleBalle.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" ,Balle Balle (576p)
 https://streams.tangotv.in/BALLEBALLE/ORIGIN/index.m3u8
-#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="BalleBalle.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" ,Balle Balle HD (720p)
-https://mcncdndigital.com/balleballetv/index.m3u8
 #EXTINF:0 group-title="HINDI ENTERTAINMENT" ,Balle Balle TV
 https://mcncdndigital.com/balleballetv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-logo="https://i.ibb.co/vZXSqf0/20240816-214223.png" ,BHEJPURI CINEMA
@@ -813,12 +467,30 @@ https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_240p/chunks.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="BhojpuriCinema.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHOJPURI_CINEMA/images/LOGO_HD/image.png" ,Bhojpuri Cinema (720p)
 https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="BollywoodClassic.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bollywood_classic.png" ,Bollywood Classic
+https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="BollywoodHD.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bollywood_hd.png" ,Bollywood HD
+http://185.121.1.163:8083/Bollywood/index.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="BollywoodMasala.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bollywood_masala.png" ,Bollywood Masala
+https://sofast-lg.vgcdn.net/sofastplayout/751631cf-7a0d-356e-676e-b84cfec03391_0_HLS/manifest.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="Bollywood OLD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bollywood_old.png" ,Bollywood OLD
+https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="BoogleBollywood.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Boogle_Bollywood.png" ,Boogle Bollywood (720p)
 https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="ColorsCineplexBollywood.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_cineplex_bollywood.png" ,Colors Cineplex Bollywood
+http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="ColorsCineplexSuperhits.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_cineplex_superhits.png" ,Colors Cineplex Superhits
+http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="COLORS.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_hd.png" ,Colors HD
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=http:%2F%2Fmaxotts.maxdigitaltv.com%2Fx-media%2FC45%2Fmaster.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="COLORSINFINITYHD.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_infinity_hd.png" ,Colors Infinity HD
+http://103.175.73.12:8080/live/29/29_0.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="ColorsKannada.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_KANNADA_HD/images/LOGO_HD/image.png" ,Colors Kannada HD (1080i)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="ColorsMarathi.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_MARATHI/images/LOGO_HD/image.png" ,Colors Marathi HD (720p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="ColorsRishteyAmericas.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_rishtey.png" ,Colors Rishtey
+http://163.61.226.31:9981/stream/channelid/297962113?profile=pass
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="ColorsRishteyAmericas.in@SD" tvg-logo="https://i.imgur.com/xkOunuW.png" ,Colors Rishtey Americas (396p)
 https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="ColorsSuper.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_SUPER/images/LOGO_HD/image.png" ,Colors Super (396p)
@@ -827,8 +499,12 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:colorssuper1.smil/playlist.m3u
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8
 #EXTINF:0 group-title="HINDI ENTERTAINMENT" ,DANGAL
 https://live-dangal.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="DANGAL2" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dangal_2.png" ,DANGAL 2
+http://103.175.73.12:8080/live/18/18_0.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="Dangal2.in@SD" tvg-logo="https://i.imgur.com/BEr1r7L.png" ,Dangal 2 (720p)
 https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="DangalTV.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dangal_tv.png" ,Dangal TV
+https://fta.ektv.in/live/17/master.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="DangalTV.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DANGAL/images/LOGO_HD/image.png" ,Dangal TV (720p)
 https://live-dangal.akamaized.net/liveabr/playlist.m3u8
 #EXTINF:0 group-title="HINDI ENTERTAINMENT" ,DANGAL2
@@ -843,8 +519,20 @@ https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8
 https://cdn.pishow.tv/ott/live/1456/master.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="E24.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_E24/images/LOGO_HD/image.png" ,E 24 (576p)
 https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="E24.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/e24.png" ,E24
+http://103.175.73.12:8080/live/159/159_0.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="Goldmines.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/goldmines_action.png" ,Goldmines
+https://fta.ektv.in/live/53/53_0.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="GoldminesAction.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/goldmines_action.png" ,Goldmines Action
+https://fta.ektv.in/live/584/master.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="GoldminesBollywood.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/goldmines_bollywood.png" ,Goldmines Bollywood
+http://103.175.73.12:8080/live/52/52_0.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="GoldminesMovies.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/goldmines_action.png" ,Goldmines Movies
+http://103.175.73.12:8080/live/51/51_0.m3u8
 #EXTINF:0 group-title="HINDI ENTERTAINMENT" ,Hindi Hits HD
 http://146.59.253.52:8080/hindihitshd/index.m3u8
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="BollywoodHD.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hollywood_hd.jpg" ,Hollywood HD
+http://iptv.prosto.tv:7000/ch50/video.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="Kadak.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Kadak.png" ,Kadak (1080p)
 https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-id="ManoranjanGrand.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143302_ld_h15_aa.png?lock=720x540" ,Manoranjan Grand (720p)
@@ -999,8 +687,6 @@ https://cdn.pishow.tv/ott/live/276/master.m3u8
 https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
 #EXTINF:-1 group-title="INDIAN" tvg-id="TVBRICSEnglish.in@SD" tvg-logo="https://i.imgur.com/8rKNuS6.png" ,TV BRICS English (1080p)
 https://engbrics.mediacdn.ru/cdn/brics/english/playlist.m3u8
-#EXTINF:-1 group-title="INDIAN" tvg-id="UBangla.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/U_Bangla.png" ,U Bangla (1080p)
-https://stream.ottlive.co.in/ubangla/index.m3u8
 #EXTINF:-1 group-title="INDIAN" tvg-id="WeatherSpy.in@SD" tvg-logo="https://i.imgur.com/KIEKOt1.png" ,WeatherSpy (India)
 https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="INDIAN" tvg-id="WOWKidz.in@Hindi" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png" ,WOW Kidz (720p)
@@ -1023,16 +709,18 @@ https://amg01448-samsungin-abpananda-samsungin-ad-pw.amagi.tv/playlist/amg01448-
 https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
 #EXTINF:-1 group-title="INDIAN BANGLA" tvg-id="AnandaBarta.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Anand_Barta.png" ,Ananda Barta (720p)
 https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
+#EXTINF:0 group-title="INDIAN BANGLA" ,BANGLA JAGO
+https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
 #EXTINF:0 group-title="INDIAN BANGLA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTELyb5Ve3GlpgkHp8i4eOQyEY7QyZVBLpsew&s" ,BANGLA+ HD
 https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 #EXTINF:-1 group-title="INDIAN BANGLA" tvg-id="DDBangla.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s142778_ld_h15_aa.png?lock=720x540" ,DD Bangla (504p)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index.m3u8
 #EXTINF:-1 group-title="INDIAN BANGLA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/ea/Enterr10_Bangla.jpeg" ,ENTEER TEN BANGLA
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_240p/chunks.m3u8
-#EXTINF:-1 group-title="INDIAN BANGLA" tvg-logo="https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Enter%2010%20Bangla.jpeg" ,Enter 10 Bangla
-https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
 #EXTINF:0 group-title="INDIAN BANGLA" ,Enter 10 Bangla
 https://live-bangla.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 group-title="INDIAN BANGLA" tvg-logo="https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Enter%2010%20Bangla.jpeg" ,Enter 10 Bangla
+https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
 #EXTINF:-1 group-title="INDIAN BANGLA" tvg-id="Enterr10Bangla.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ENTERR10_BANGLA/images/LOGO_HD/image.png" ,Enterr 10 Bangla (720p)
 https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
 #EXTINF:-1 group-title="INDIAN BANGLA" tvg-logo="https://i.postimg.cc/Bvc76qGZ/Enterr10-Bangla.png" ,Enterr10 Bangla
@@ -1069,10 +757,20 @@ https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/playlist/amg01448-
 https://server.zillarbarta.com/ZBCINEMA/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="INDIAN BANGLA" ,ZB MUSIC
 https://server.zillarbarta.com/zbmusic/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="ISLAMIC" tvg-id="AlQuranAlKareemTV.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/al_quran_al_kareem_tv.png" ,Al Quran Al Kareem TV
+http://m.live.net.sa:1935/live/quran/gmswf.m3u8
+#EXTINF:-1 group-title="ISLAMIC" tvg-id="AlSunnahAlNabawiyah.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/al_sunnah_al_nabawiyah.png" ,Al Sunnah Al Nabawiyah TV
+http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
+#EXTINF:-1 group-title="ISLAMIC" tvg-id="AlAtabaQuran.iq" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/alquran_iraq.png" ,Al-Ataba Al-Alawiya Quran TV
+https://ktvlive.online/stream/hls/ch1.m3u8
+#EXTINF:-1 group-title="ISLAMIC" tvg-id="AlMahdiTV.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/al_mahditv.png" ,Al-Mahdi TV
+https://iptv.almahditv.com/almahditv/playlist.m3u8
 #EXTINF:0 group-title="ISLAMIC" ,Al-quran
 https://ktvlive.online/stream/hls/ch1.m3u8
 #EXTINF:-1 group-title="ISLAMIC" ,Arihant TV
 https://aasthaott.akamaized.net/110923/smil:arihant.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 group-title="ISLAMIC" tvg-id="BahrainQuran.bh" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bahrain_quran.png" ,Bahrain Quran TV
+https://5c7b683162943.streamlock.net:443/live/ngrp:bahrainquran_all/chunklist_w1461721754_b978000.m3u8
 #EXTINF:-1 group-title="ISLAMIC" ,God TV
 https://hlsb-us.god.tv/GODTV/USA-480.m3u8
 #EXTINF:-1 group-title="ISLAMIC" tvg-id="PeaceTVBangla.ae@SD" tvg-logo="https://i.imgur.com/1ztVXUi.png" ,Peace TV Bangla (1080p)
@@ -1085,10 +783,42 @@ https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/tracks-v2a1/mono.m3u8
 https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8
 #EXTINF:0 group-title="KIDS" ,Baby Shark TV
 https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/playlist.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-id="CartoonNetworkAsia.sg@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" ,Cartoon Network Asia
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-id="CartoonNetworkCEE.uk@Hungary" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" ,Cartoon Network CEE
+http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-id="CartoonNetworkCEE.uk@Ukraine" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" ,Cartoon Network CEE Ukraine
+http://45.132.87.69:8080/cartoon_network/index.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-id="CartoonNetwork.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" ,Cartoon Network Latin
+http://45.228.234.30:16000/play/a006/index.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-id="Add_CARTOON-TV" tvg-logo="https://daeol6gzwg16.cloudfront.net/lg/cartoon-tv/logo/Cartoon classics-tv-400x200.png" ,CARTOON-TV
+https://streams2.sofast.tv/ptnr-lg/title-CARTOON_TV_LG/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d560fb51-529a-4ccc-94bf-01cfb10a1996/manifest.m3u8?
+#EXTINF:-1 group-title="KIDS" tvg-id="Cartoonito.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito.png" ,Cartoonito
+http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-id="CartoonitoCEE.uk@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito_cee.png" ,Cartoonito CEE
+http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-id="Cartoonito.it" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito.png" ,Cartoonito Italy
+https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-id="Cartoonito.la" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito.png" ,Cartoonito Latin America
+http://45.228.234.30:16000/play/a00h/index.m3u8
 #EXTINF:-1 group-title="KIDS" tvg-logo="https://i.ibb.co/br8260j/20240803-103819.png" ,DISCOVERY KIDS
 https://dplus.gammacdn.workers.dev/videos/113.m3u8
 #EXTINF:-1 group-title="KIDS" tvg-logo="https://sunplex.net/iptv/logo/skynet-sports-2.jpg" ,Discovery Kids
 https://dplus.gammacdn.workers.dev/videos/113.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-id="DiscoveryKids.la" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/discovery_kids.png" ,Discovery Kids Latin America
+http://38.224.231.176:8000/play/a01j/index.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-id="DisneyChannel" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel.png" ,Disney Channel
+http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts
+#EXTINF:-1 group-title="KIDS" tvg-id="disneychannel.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel_east.png" ,Disney Channel East
+http://45.228.234.30:16000/play/a01u/index.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-id="DisneyChannelHD.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel_hd_hindi.png" ,Disney Channel HD Hindi
+https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts
+#EXTINF:-1 group-title="KIDS" tvg-id="DisneyJunior.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_junior.png" ,Disney Junior
+http://88.212.15.50/live/test_disney_junior/playlist.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-id="DisneyXD.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_xd.png" ,Disney XD
+http://185.227.34.179:8080/disney-xd/index.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-id="EBSKids.kr@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ebs_kids.png" ,EBS Kids
+https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
 #EXTINF:-1 group-title="KIDS" tvg-logo="https://sunplex.net/iptv/logo/channel-9.jpg" ,RogeenTV
 https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KIDS" tvg-logo="https://i.ibb.co/yBYRgLt/20240813-063955.png" ,RONGEEN TV
@@ -1103,16 +833,64 @@ https://amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv/playlist/amg0
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:0 group-title="KIDS" tvg-logo="https://i.ibb.co/0D563M3/IMG-20240129-070827.png" ,𝙋𝘽𝙎 𝙆𝙄𝘿𝙎
 https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8?DVR
+#EXTINF:-1 group-title="MOVIES" tvg-id="AMCTriller" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/best_thriller_tv.png" ,AMC Thriller
+https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/playlist.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="AMCTV.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/amc_tv.png" ,AMC TV
+https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/playlist.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="ARTFLIXMovieClassics.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/artflix_movie_classics.png" ,Artflix Movie Classics
+https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="AXNMovies.pt" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/axn_movies.png" ,AXN Movies
+http://50.7.120.34:8080/AXN_BLACK/index.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="BratTV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_brat_tv.png" ,Brat TV
+https://brat-samsung-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="Bravo.intl" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bravo.png" ,Bravo
+http://41.205.93.154/BRAVO/index.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="CINEMAXEAST" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cinemax_east.png" ,Cinemax East
+http://45.228.234.30:16000/play/a027/index.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="cinemax_moremax.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cinemax_moremax.png" ,Cinemax MoreMax
+http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="Cinemax.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cinemax_west.svg" ,Cinemax West
+http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="Cinevault80s.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cinevault_80s.png" ,Cinevault 80s
+https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="CinevaultMurder.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cinevault_80s.png" ,Cinevault Murder and Mayhem
+https://gsn-cinevault-70s-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="CinevaultWesterns.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cinevault_80s.png" ,Cinevault Westerns
+https://gsn-cinevault-westerns-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="30A TV Classic Movies" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/artflix_movie_classics.png" ,Classic Movies
+https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="FX2" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_fx2.png" ,EN | FX2
+https://toonixhls.wns.live/hls/stream.m3u8
 #EXTINF:0 group-title="MOVIES" ,FRA FILM
 https://afrafhls.wns.live/hls/stream.m3u8
 #EXTINF:0 group-title="MOVIES" tvg-logo="https://images.crunchbase.com/image/upload/c_pad,h_170,w_170,f_auto,b_white,q_auto:eco,dpr_1/m9kufdwxrebnfsaade94" ,FX2
 https://toonixhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="GrandCinema" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png" ,Grand Cinema
+https://gcinemahls.wns.live/hls/stream.m3u8
 #EXTINF:0 group-title="MOVIES" ,Grand Cinema
 https://gcinemahls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="GravitasMovies.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/gravitas_movies.png" ,Gravitas Movies
+https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="GREATmovies.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/great_movies.png" ,GREAT! Movies
+https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
 #EXTINF:0 group-title="MOVIES" ,GREAT! movies
 https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="Great! romance" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png" ,GREAT! Romance
+https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
 #EXTINF:0 group-title="MOVIES" ,GREAT! romance
 https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="GrjngoWesternMovies.de" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/grjngo_western_movies.png" ,Grjngo Western Movies
+https://amogonetworx-grjngo-2-eu.plex.wurl.tv/2000.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="GROOVE" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_groove.jpg" ,GROOVE
+http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="HallmarkMystery.us@East" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hallmark_mystery.png" ,Hallmark Mystery
+http://41.205.93.154/HALLMARK/index.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="HBOAsia.sg" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica-mediano.png" ,HBO Sur ²
+http://45.188.229.33:8000/play/a12r/index.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="HBOPlusLatinAmerica.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_latin_america.svg" ,HBO+ Latin America
+https://streaming.onnethn.com/HBO/playlist.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-id="HiDost.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_hi_dost.png" ,Hi Dost!
+https://cdn.pishow.tv/ott/live/224/master.m3u8
 #EXTINF:0 group-title="MOVIES" ,MovieBox
 https://cdn3.skygo.mn/live/disk1/Moviebox/HLS-FTA/Moviebox.m3u8
 #EXTINF:0 group-title="MOVIES" ,Persiana Cinema
@@ -1121,16 +899,46 @@ https://cinehls.persiana.live/hls/stream.m3u8
 https://slonehls.wns.live/hls/stream.m3u8
 #EXTINF:0 group-title="MOVIES" ,SL2
 https://sltwohls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="1Mus" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/other_1mus.jpg" ,1Mus
+http://hz1.teleport.cc/HLS/HD.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="247BoxTV.ir" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/247_box_tv.png" ,247 Box TV
+https://hls.247box.live/hls/stream.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="custom.30amusic" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/30a_music.png" ,30A Music
+https://30a-tv.com/music.m3u8
 #EXTINF:0 group-title="MUSIC" tvg-logo="https://persiana.unaux.com/wp-content/uploads/2024/05/persiana-4kurdhd.png" ,4 KURD
 https://4kuhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="4Music.fr@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/4_music.png" ,4 Music
+https://musichls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="8XM.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/8xm.png" ,8XM
+https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="9XJalwa.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/9x_jalwa.png" ,9X Jalwa
+https://fta.ektv.in/live/161/master.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="9XM.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/9xm.png" ,9XM
+http://103.175.73.12:8080/live/155/155_0.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="A2iMusic.sn@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/a2i_music.png" ,A2i Music
+https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
 #EXTINF:0 group-title="MUSIC" ,AFN MUSIC
 https://bozztv.com/1gbw5/tintv2/tintv2/chunklist.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="Afrobeats" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/other_afrobeats.jpg" ,Afrobeats
+http://stream.ecable.tv/afrobeats/index.m3u8
 #EXTINF:0 group-title="MUSIC" ,Afrobeats
 https://stream.ecable.tv/afrobeats/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="AfroLandTV.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/afrolandtv.png" ,AfroLandTV
+https://alt-al.otteravision.com/alt/al/al.m3u8
 #EXTINF:0 group-title="MUSIC" ,Bruno TV
 https://stream1.xdevel.com/video0s975758-1047/stream/chunks.m3u8
-#EXTINF:0 group-title="MUSIC" ,HINDI NON STOP MUSIC HD
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tehelkatv.stream/playlist.m3u8?st=mpYcnhs9aQm-RJNPQSmA3A&e=1798597486&n=86.106
+#EXTINF:-1 group-title="MUSIC" tvg-id="HindiHits.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_discovery_kids_hindi.jpg" ,Hindi Hits HD
+https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="JooMusic.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/joo_music.png" ,Joo Music
+https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="Kadak" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/kadak.png" ,Kadak
+https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="M1.ua@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/m1.png" ,M1
+http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="M2.ua@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/m2.png" ,M2
+http://88.212.7.14/live/m2_hun/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-id="M20Music" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_m20_music.png" ,M20 Music
+https://streamcdne2-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/chunklist_b1064000.m3u8
 #EXTINF:0 group-title="MUSIC" ,M20 Music
 https://streamcdne2-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/chunklist_b1064000.m3u8
 #EXTINF:0 group-title="MUSIC" ,Oxygen Music
@@ -1139,8 +947,12 @@ https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 https://hls.sunmusic.live/hls/stream.m3u8
 #EXTINF:0 group-title="NEWS" ,Africa 24 English
 https://edge17.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
-#EXTINF:-1 group-title="NEWS" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/1200px-Aljazeera_eng.svg.png" ,Al Jazeera HD
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/aljazeera.stream/playlist.m3u8?st=GMgtNnZI9Zg9QY5PJ-4Nag&e=1798596821&n=86.106
+#EXTINF:-1 group-title="NEWS" tvg-id="Arirang.kr" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/arirang.png" ,Arirang
+https://dash3.antik.sk/live/test_arirang/playlist.m3u8
+#EXTINF:-1 group-title="NEWS" tvg-id="ATNSamachar.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/atn_samachar.png" ,ATN Samachar
+https://newsliveindia.com:4433/atn/index.m3u8
+#EXTINF:-1 group-title="NEWS" tvg-id="AwaazIndiaTV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnbc_awaaz.png" ,Awaaz India TV
+http://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
 #EXTINF:-1 group-title="NEWS" ,BBC News
 https://d2vnbkvjbims7j.cloudfront.net/containerA/LTN/playlist.m3u8?v=1
 #EXTINF:0 group-title="NEWS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/BBC_News_2022_%28Alt%29.svg/150px-BBC_News_2022_%28Alt%29.svg.png" ,BBC News UK
@@ -1151,16 +963,26 @@ https://d2vnbkvjbims7j.cloudfront.net/containerA/LTN/playlist.m3u8
 https://cdn4.skygo.mn/live/disk1/BBC_News/HLSv3-FTA/BBC_News.m3u8
 #EXTINF:-1 group-title="NEWS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/19/CBS_News.svg" ,CBS NEWS
 https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+#EXTINF:-1 group-title="NEWS" tvg-id="CNAInternational.sg" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cna_international.png" ,CNA International
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+#EXTINF:-1 group-title="NEWS" tvg-id="CNAOriginals.sg@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cna_originals.png" ,CNA Originals
+https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="NEWS" tvg-id="CNBC.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnbc.png" ,CNBC
+https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="NEWS" ,CNN
 https://amg01448-samsungin-cnnnow-samsungin-4npqg.amagi.tv/playlist/amg01448-samsungin-cnnnow-samsungin/playlist.m3u8
+#EXTINF:-1 group-title="NEWS" tvg-id="CNNInternational.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnn_international.png" ,CNN International
+https://mediapackage-ptcn-source.fullscreen.nz/index.m3u8
+#EXTINF:-1 group-title="NEWS" tvg-id="CNNInternational.eu" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnn_international.png" ,CNN International (Europe)
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 #EXTINF:0 group-title="NEWS" ,CNN News 18
 https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 group-title="NEWS" tvg-id="CNNNews18" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnn_international.png" ,CNN News18
+https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 group-title="NEWS" ,DW English
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8?v=1
 #EXTINF:-1 group-title="NEWS" ,DW Naws
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
-#EXTINF:0 group-title="NEWS" ,DW News
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dwnews.stream/playlist.m3u8?st=79_uZyt7-4mP6HX3ALsLyQ&e=1798596850&n=86.106
 #EXTINF:-1 group-title="NEWS" tvg-logo="https://i.postimg.cc/q7HXJQH8/Zee-Bangla-HD.png" ,DW NEWS
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 group-title="NEWS" ,FOX NEWS
@@ -1181,18 +1003,52 @@ https://d39chvnxm26pgp.cloudfront.net/v1/master/72588bff830dec7b26d7cbbf5f3c2492
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:0 group-title="OTHERS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/2M_TV_logo.svg/1920px-2M_TV_logo.svg.png" ,2M MONDE PLUS
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
+#EXTINF:-1 group-title="OTHERS" tvg-id="AfarinTV.iq@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_afarin_tv.png" ,Afarin TV
+https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 group-title="OTHERS" tvg-id="AFNTV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ar_afn_tv.png" ,AFN TV
+https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
+#EXTINF:-1 group-title="OTHERS" tvg-id="AfraFilm.ir@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/afra_film.png" ,Afra Film
+https://afrafhls.wns.live/hls/stream.m3u8
 #EXTINF:0 group-title="OTHERS" ,Arirang TV
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:0 group-title="OTHERS" ,ART TV_🇵🇹
 https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
 #EXTINF:0 group-title="OTHERS" ,CMC TV
 https://stream.cmctv.hr:49998/cmc/live.m3u8
+#EXTINF:-1 group-title="OTHERS" tvg-id="ColourBlind.intl" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colour_blind.png" ,Colour Blind
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7e58f6fd-62bc-49bc-9ec6-2766ed521743/manifest.m3u8
+#EXTINF:-1 group-title="OTHERS" tvg-id="Cowboy Movie Channel" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png" ,Cowboy Movie Channel
+https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4434fd47-6d46-43e9-b132-fab122edc732/manifest.m3u8?ads.channel=6593&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=MOVIES&ads.channel_name=CowboyMovieChannel&ads.language=ENG&ads.user=0
+#EXTINF:-1 group-title="OTHERS" tvg-id="Crime & Justice" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/crime_and_justice.png" ,Crime & Justice
+https://d1vsdt3c2xcxl2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h309rib7av3rk/playlist.m3u8
+#EXTINF:-1 group-title="OTHERS" tvg-id="CrimePlusInvestigation" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/crime_plus_investigation.png" ,Crime + Investigation
+http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
+#EXTINF:-1 group-title="OTHERS" tvg-id="Crime Scene TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/crime_scene_tv.png" ,Crime Scene TV
+https://d1si3n1st4nkgb.cloudfront.net/10502/89001003/hls/master.m3u8?ads.xumo_channelId=89001003&ads.xumo_streamId=89001003&ads.caid=Indigenius&ads.csid=samsungtvplus_in_indigeniuscrimescenetv_ssai&ads.sfid=&ads.afid=Indigenius&ads.xumo_platform=samsung&ads._fw_is_lat=%7BTARGETOPT%7D&ads._fw_us_privacy=1---&ads._fw_coppa=0&ads._fw_did=%7BPSID%7D&ads._fw_content_category=IAB1-7&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=samsung&ads._fw_gdpr=1&ads._fw_gdpr_consent=%7BTC_STRING%7D&ads._fw_h_x_country=IN&ads.appVersion=&ads.appName=%7BAPP_NAME%7D&ads.xumo_contentId=1101&ads.xumo_contentName=Indigenius&ads.xumo_providerId=1101&ads.xumo_providerName=Indigenius&ads.xumo_adsystem=mediatailor&ads.xumo_channelName=indigeniuscrimescenetv_in&ads.tpcl=MIDROLL&ads._fw_app_store_url=%7BAPP_DOMAIN%7D
+#EXTINF:-1 group-title="OTHERS" tvg-id="ATV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/atv.png" ,Divya TV
+https://vg-pitaaratvlive.akamaized.net/v1/vglive-sk-906482/playlist.m3u8
+#EXTINF:-1 group-title="OTHERS" tvg-id="DocuBox.nl@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/docubox.png" ,DocuBox
+https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
+#EXTINF:-1 group-title="OTHERS" tvg-id="DocumentaryPlus" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/documentary_plus_international.png" ,Documentary+ USA
+https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="OTHERS" tvg-id="DottoTV.ro@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dotto_tv.png" ,Dotto TV
+https://live.dottotv.ro/index.m3u8
+#EXTINF:-1 group-title="OTHERS" tvg-id="DesiChannel" tvg-logo="https://www.parsatv.com/index_files/channels/dovechannel.png" ,Dove Channel
+https://linear-896.frequency.stream/dist/xumo/896/hls/master/playlist.m3u8
 #EXTINF:0 group-title="OTHERS" ,K Cine 🇵🇹
 https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
 #EXTINF:0 group-title="OTHERS" ,Telemundo
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_1080.m3u8
+#EXTINF:-1 group-title="PAKISTAN" tvg-id="APlus.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/a_plus.png" ,A Plus
+https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
 #EXTINF:-1 group-title="PAKISTAN" tvg-id="ABNUrdu.us" tvg-logo="https://i.imgur.com/Y9ScPIl.png" ,ABN Urdu (540p)
 https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
+#EXTINF:-1 group-title="PAKISTAN" tvg-id="ARYDigital.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ary_digital.png" ,ARY Digital
+https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
+#EXTINF:-1 group-title="PAKISTAN" tvg-id="ARYNews.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ary_news.webp" ,ARY News
+https://arynewsm.aryzap.com/v1/0183ea205add0b8ed5941a38bc6f/018ad63928611ea50695040da296/main.m3u8
+#EXTINF:-1 group-title="PAKISTAN" tvg-id="ARYQTV.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ary_qtv.png" ,ARY QTV
+https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/ARYQTVH264_720p.m3u8
 #EXTINF:-1 group-title="PAKISTAN" tvg-id="DunyaNews.pk" tvg-logo="https://i.imgur.com/1PbtW0y.png" ,Dunya News (INT Feed) (720p) [Not 24/7]
 https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
 #EXTINF:-1 group-title="PAKISTAN" tvg-id="FazalTV.pk" tvg-logo="https://i.imgur.com/c0fvKia.png" ,Fazal TV (1080p)
@@ -1221,78 +1077,6 @@ https://livecdn.live247stream.com/praise/tv/playlist.m3u8
 https://zindisorani.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1 group-title="PAKISTAN" tvg-id="ZindagiTV.pk" tvg-logo="https://i.imgur.com/XBHvR5J.png" ,Zindagi TV (576p) [Not 24/7]
 https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8
-#EXTINF:0 group-title="Portugal" ,ARTV Canal Parlamento (720p) [Not 24/7]
-https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Bigtime (720p)
-https://103f01c3ff79408e83c9212f8a374ecc.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_BjgtjmeDarmoweFilmy/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Car City Adventures (720p)
-https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/b6397b24-18b0-49c2-80bf-0333ae568e37/5.m3u8
-#EXTINF:0 group-title="Portugal" ,EbS (1080p)
-https://streams.prd.commavservices.eu/live/ebs/index.m3u8
-#EXTINF:0 group-title="Portugal" ,EbS+ (1080p)
-https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
-#EXTINF:0 group-title="Portugal" ,EWTN Europe (720p) [Not 24/7]
-https://cdn3.wowza.com/1/T2NXeHF6UGlGbHY3/WFluRldQ/hls/live/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Fail Army (720p)
-https://bd93cfed.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZhaWxBcm15X0hMUw/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,FIFA+ (720p)
-https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Grjngo (720p)
-https://b6c7c7d1020a4588982ca7c2625f85d1.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_GrjngoWesterny/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Kuriakos Cine (1080p)
-https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Kuriakos Kids (1080p)
-https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Kuriakos Music (1080p)
-http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Kuriakos TV (1080p)
-https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Maná Church Online (1080p) [Not 24/7]
-https://w2.manasat.com/church-online/smil:church-online.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Maná Cirkev Online (1080p) [Not 24/7]
-https://w2.manasat.com/cirkev-online/smil:cirkev-online.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Maná Iglesia Online (1080p) [Not 24/7]
-https://w2.manasat.com/iglesia-online/smil:iglesia-online.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Maná Igreja Online (1080p) [Not 24/7]
-https://w1.manasat.com/igrejaonline/smil:igrejaonline.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Maná Tserkov' Onlayn (1080p) [Not 24/7]
-https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Maná Église Online (1080p) [Not 24/7]
-https://w2.manasat.com/eglise-online/smil:eglise-online.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Moconomy (1080p)
-https://3ee905090d464be5a51478fd9c642e93.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pl_Moconomy/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Peer TV Alto Adige (1280p)
-https://iptv.peer.biz/live/peertv-it.m3u8
-#EXTINF:0 group-title="Portugal" ,Peer TV South Tyrol (1280p)
-https://iptv.peer.biz/live/peertv-en.m3u8
-#EXTINF:0 group-title="Portugal" ,Peer TV Südtirol (1080p)
-https://iptv.peer.biz/live/peertv.m3u8
-#EXTINF:0 group-title="Portugal" ,Porto Canal (720p)
-https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Red Carpet TV International (1080p)
-https://fast-rakuten.okast.tv/fa2e8c4385712f9a9076eaf728c751de/channels/1a6ecfaa-40c6-41b8-8634-595c424f856e/21f67fd1-4d21-43ba-8ad8-3afac9982c25/master.m3u8
-#EXTINF:0 group-title="Portugal" ,Rádio Sines (720p) [Geo-blocked]
-https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,SIC Alta Definição (1080p)
-https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/fc831b20-f252-4e7d-8cc5-2d05f4d43c1c/media_.m3u8
-#EXTINF:0 group-title="Portugal" ,SIC Replay (1080p)
-https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/d47eae0f-ad77-414a-9a1d-2a6628ba18c3/media_.m3u8
-#EXTINF:0 group-title="Portugal" ,TV Maná 1 (1080p)
-https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,TV Maná 2 (1080p)
-https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,TV Maná Brasil (1080p)
-https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,TV Maná English (1080p)
-https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,TV Maná Español (1080p)
-https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,TV Maná Russkiy (1080p)
-https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,Viasat Explore Classic (720p)
-https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
-#EXTINF:0 group-title="Portugal" ,World Poker Tour (1080p)
-https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/15d59f2f-80da-4448-9bce-775cc9f470f7/1.m3u8
 #EXTINF:7200 group-title="SPANISH" ,3/24 (1080p)
 https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
 #EXTINF:60 group-title="SPANISH" ,8 La Marina TV (576p)
@@ -1311,10 +1095,10 @@ https://cloudvideo.servers10.com:8081/8108/index.m3u8
 https://streaming01.gestec-video.com/hls/artequatreAlacanti.m3u8
 #EXTINF:30 group-title="SPANISH" ,Alcarria TV (576p) [Not 24/7]
 http://217.182.77.27/live/alcarriatv-livestream.m3u8
-#EXTINF:0 group-title="SPANISH" ,Alcarria TV (576p) [Not 24/7]
-https://cls.alcarria.tv/alcarriatv/livestream/playlist.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="AlcarriaTV.es@SD" ,Alcarria TV (576p) [Not 24/7]
 http://217.182.77.27/live/alcarriatv-livestream.m3u8
+#EXTINF:0 group-title="SPANISH" ,Alcarria TV (576p) [Not 24/7]
+https://cls.alcarria.tv/alcarriatv/livestream/playlist.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="AlcarriaTV.es@SD" ,Alcarria TV (576p) [Not 24/7]
 https://cls.alcarria.tv/alcarriatv/livestream/playlist.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="ArabiTV.es@SD" ,Arabí TV (1080p)
@@ -1325,10 +1109,10 @@ https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
 https://amg01796-amg01796c8-rakuten-es-5333.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladees-rakutenes/playlist.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="BobEsponja.de@ES" ,Bob Esponja (720p)
 https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8
-#EXTINF:7200 group-title="SPANISH" ,Bon Dia TV (1080p)
-https://directes-tv-int.3catdirectes.cat/live-origin/bondia-hls/master.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="BonDiaTV.es@SD" ,Bon Dia TV (1080p)
 https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
+#EXTINF:7200 group-title="SPANISH" ,Bon Dia TV (1080p)
+https://directes-tv-int.3catdirectes.cat/live-origin/bondia-hls/master.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="BonDiaTV.es@SD" ,Bon Dia TV (1080p)
 https://directes-tv-int.3catdirectes.cat/live-origin/bondia-hls/master.m3u8
 #EXTINF:23 group-title="SPANISH" ,Cadena Elite (720p) [Not 24/7]
@@ -1507,14 +1291,14 @@ https://elche7tv.gestec-video.com/hls/canal2.m3u8
 https://video3.lhdserver.es/empordatv2/live.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="EmpordaTV.es@SD" ,Empordà TV (1080p)
 https://video3.lhdserver.es/empordatv2/live.m3u8
+#EXTINF:-1 group-title="SPANISH" tvg-id="Esport3.es@SD" ,Esport3 (1080p) [Geo-blocked]
+https://directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8
 #EXTINF:0 group-title="SPANISH" ,Esport3 (1080p) [Geo-blocked]
+https://directes-tv-cat.3catdirectes.cat/live-origin/esport3-hls/master.m3u8
+#EXTINF:-1 group-title="SPANISH" tvg-id="Esport3.es@SD" ,Esport3 (1080p) [Geo-blocked]
 https://directes-tv-cat.3catdirectes.cat/live-origin/esport3-hls/master.m3u8
 #EXTINF:0 group-title="SPANISH" ,Esport3 (1080p) [Geo-blocked]
 https://directes-tv-es.3catdirectes.cat/live-origin/esport3-hls/master.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="Esport3.es@SD" ,Esport3 (1080p) [Geo-blocked]
-https://directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="Esport3.es@SD" ,Esport3 (1080p) [Geo-blocked]
-https://directes-tv-cat.3catdirectes.cat/live-origin/esport3-hls/master.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="Esport3.es@Originals" ,Esport3 (1080p) [Not 24/7]
 https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="Esport3.es@Originals" ,Esport3 (1080p) [Not 24/7]
@@ -1543,12 +1327,6 @@ https://cdn1.etbon.eus/etb1on/index.m3u8
 https://multimedia.eitb.eus/live-content/etb2hd-hls/bitrate_4.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="ETB2On.es@HD" ,ETB2 On (1080p)
 https://cdn1.etbon.eus/etb2on/index.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="EuronewsSpanish.fr@SD" ,Euronews Spanish (720p)
-https://jmp2.uk/plu-60d3583ef310610007fb02b1.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="FailArmy.us@US" ,FailArmy (720p)
-https://jmp2.uk/plu-5f1abf5fafb5ee0007d4d0ca.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="FIFAPlus.uk@English" ,FIFA+ (720p)
-https://jmp2.uk/plu-660c29f80cd4630008f1547c.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="GaliciaTVEuropa.es@SD" ,Galicia TV Europa (720p)
 https://crtvg-europa.flumotion.cloud/playlist.m3u8
 #EXTINF:0 group-title="SPANISH" ,Goiena Eus (720p)
@@ -1563,12 +1341,8 @@ https://cloud.streamingconnect.tv/hls/guadatv/guadatv.m3u8
 https://cloud.streamingconnect.tv/hls/guadatv/guadatv.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="Historia.es@HD" ,Historia HD (1080p)
 https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="HistoriaYVida.es@SD" ,Historia y Vida (720p)
-https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8
 #EXTINF:-1 group-title="SPANISH" ,Ideas en 5 minutos (1080p)
 https://soul-5mincraftspa-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="ImasTV.es@SD" ,Imás TV (1080p) [Not 24/7]
-https://secure3.todostreaming.es/live/imastv-livestream.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="InteralmeriaTV.es@SD" ,Interalmeria TV (1080p)
 https://interalmeria.tv/directo/live.m3u8
 #EXTINF:0 group-title="SPANISH" ,Intercomarcal TV (576p) [Not 24/7]
@@ -1627,34 +1401,18 @@ https://limited2.todostreaming.es/live/m95-livestream.m3u8
 https://limited2.todostreaming.es/live/m95-livestream.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="MaestratTV.es@SD" ,Maestrat TV (1080p)
 https://stream.maestrat.tv/hls/stream.m3u8
-#EXTINF:-1 group-title="SPANISH" ,Metal Rocks (720p)
-https://jmp2.uk/plu-686cd8bb9d079f48dbbdfecb.m3u8
 #EXTINF:0 group-title="SPANISH" ,Mijas 3.40TV (720p)
 https://streaming004.gestec-video.com/hls/MIJAS.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="Mijas340TV.es@SD" ,Mijas 3.40TV (720p)
 https://streaming004.gestec-video.com/hls/MIJAS.m3u8
-#EXTINF:-1 group-title="SPANISH" ,MODUS Super Series Darts
-https://jmp2.uk/plu-67164414e40c4a00087f450d.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="MrBeanAnimated.uk@ES" ,Mr. Bean Anime Spain (1080p)
 https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="MTVCatfishTVShow.de@ES" ,MTV Catfish TV Show (720p)
-https://jmp2.uk/plu-5f1ab3c7778230000735cf41.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="MTVDating.de@ES" ,MTV Dating (720p)
-https://jmp2.uk/plu-600169ec77e6f70008fa9cf0.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="MTVReality.de@ES" ,MTV Reality (720p)
-https://jmp2.uk/plu-6130d8dc943001000708548d.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="MTVTeenMom.de@ES" ,MTV Teen Mom (720p)
-https://jmp2.uk/plu-604f81a49ef73300070e554f.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="MTVVerguenzaajena.de@ES" ,MTV Vergüenza ajena (720p)
-https://jmp2.uk/plu-63eb9495a8b227000841bf64.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="MusicTVGranada.es@SD" ,Music TV Granada (1080p) [Not 24/7]
 https://cloudvideo.servers10.com:8081/8032/index.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="MyTimeMovieNetwork.es@SD" ,MyTime movie network Spain (1080p)
 https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="NatureTime.ca@ES" ,Nature Time (1080p)
 https://amg00090-amgnaturetimeemea-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="NatureTime.ca@ES" ,Nature Time (720p)
-https://jmp2.uk/plu-60dd6b1da79e4d0007309455.m3u8
 #EXTINF:0 group-title="SPANISH" ,NatureTime
 https://shls-live-ak.akamaized.net/out/v1/b06a89a463764d3688cda337d40dc5bf/index.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="NatureTime.ca@ES" ,NatureTime (1080p)
@@ -1685,16 +1443,6 @@ https://cloudvideo.servers10.com:8081/8116/index.m3u8
 https://broadcasting.parlamentodenavarra.es/live/canal1/master.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="PlatziTV.es@SD" ,Platzi TV (1080p)
 https://mdstrm.com/live-stream-playlist/629a63ae8df27c082901f78b.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="PlutoTVJunior.de@ES" ,Pluto TV Junior (720p)
-https://jmp2.uk/plu-5f1aa9bcd8160700076d45d1.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="PlutoTVKidsClassics.de@ES" ,Pluto TV Kids Classics (720p)
-https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="PlutoTVKids.de@ES" ,Pluto TV Kids Spain (720p)
-https://jmp2.uk/plu-5f1aab1d29b39600073e243f.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="PlutoTVSnooker900.de@ES" ,Pluto TV Snooker 900 (720p)
-https://jmp2.uk/plu-69148c470155f9b136b5d856.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="PlutoTVTeen.de@ES" ,Pluto TV Teen (720p)
-https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8
 #EXTINF:0 group-title="SPANISH" ,POP World TV (720p)
 https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="POPWorldTV.es@SD" ,POP World TV (720p)
@@ -1707,24 +1455,16 @@ https://bit.controlstreams.com:5443/LiveApp/streams/punt3.m3u8
 https://bit.controlstreams.com:5443/LiveApp/streams/punt3.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="Radio3.es@SD" ,Radio 3 (720p)
 https://rtvelivestream.rtve.es/rtvesec/rne/rne3_main.m3u8
-#EXTINF:0 group-title="SPANISH" ,Radio Carnaval TV (720p) [Not 24/7]
-https://eu1.servers10.com:8081/8116/index.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="RadioCarnavalTV.es@SD" ,Radio Carnaval TV (720p) [Not 24/7]
-https://eu1.servers10.com:8081/8116/index.m3u8
 #EXTINF:0 group-title="SPANISH" ,Radio Televisión Mogán (1080p)
 https://cloudvideo.servers10.com:8081/8028/index.m3u8
 #EXTINF:0 group-title="SPANISH" ,Rakuten Viki (720p)
 https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_RakutenViki-1/048a962c-e84b-4a0e-aeb3-98376f4b9953/2.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="RallyTV.us@SD" ,Rally TV (720p)
-https://jmp2.uk/plu-696e02423b9ce349c90edef9.m3u8
 #EXTINF:0 group-title="SPANISH" ,Real Madrid TV (404p)
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="RealMadridTV.es@SD" ,Real Madrid TV (726p)
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="RealMadridTVEnglish.es@SD" ,Real Madrid TV English [Geo-blocked]
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
-#EXTINF:-1 group-title="SPANISH" ,Realmadrid TV (720p)
-https://jmp2.uk/plu-65f96cd34e01740008ef1c97.m3u8
 #EXTINF:0 group-title="SPANISH" ,Ribera TV (576p)
 https://common01.todostreaming.es/live/ribera-livestream.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="RiberaTV.es@SD" ,Ribera TV (576p)
@@ -1733,30 +1473,22 @@ https://common01.todostreaming.es/live/ribera-livestream.m3u8
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="RTVVida.es@SD" ,RTV Vida (1080p)
 https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="Runtime.us@SD" ,Runtime (720p)
-https://jmp2.uk/plu-6086d3f420fc8500075f8dbf.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="RadioBocairentTV.es@SD" ,Ràdio Bocairent TV (1080p) [Not 24/7]
 http://185.81.77.4/BocairentTV/index.m3u8
 #EXTINF:0 group-title="SPANISH" ,Sol Música (720p)
 https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="SolMusica.es@SD" ,Sol Música (720p)
 https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="SpaceLivepoweredbysen.uk@SD" ,Space Live
-https://jmp2.uk/plu-69b3db5d61e8e298254c7108.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="SpektraTV.es@SD" ,SpektraTV (720p)
 https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="SPANISH" tvg-id="SX3.es@SD" ,SX3 (1080p) [Geo-blocked]
+https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8
 #EXTINF:0 group-title="SPANISH" ,SX3 (1080p) [Geo-blocked]
+https://directes-tv-cat.3catdirectes.cat/live-origin/super3-hls/master.m3u8
+#EXTINF:-1 group-title="SPANISH" tvg-id="SX3.es@SD" ,SX3 (1080p) [Geo-blocked]
 https://directes-tv-cat.3catdirectes.cat/live-origin/super3-hls/master.m3u8
 #EXTINF:0 group-title="SPANISH" ,SX3 (1080p) [Geo-blocked]
 https://directes-tv-es.3catdirectes.cat/live-origin/super3-hls/master.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="SX3.es@SD" ,SX3 (1080p) [Geo-blocked]
-https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="SX3.es@SD" ,SX3 (1080p) [Geo-blocked]
-https://directes-tv-cat.3catdirectes.cat/live-origin/super3-hls/master.m3u8
-#EXTINF:0 group-title="SPANISH" ,Tarotéame (576p)
-https://5d2733224ac48.streamlock.net/taroteame/tarot_web/playlist.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="Taroteame.es@SD" ,Tarotéame (576p)
-https://5d2733224ac48.streamlock.net/taroteame/tarot_web/playlist.m3u8
 #EXTINF:0 group-title="SPANISH" ,Tele Elx (1080p)
 https://tvdirecto.teleelx.es/stream/teleelx.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="TeleElx.es@SD" ,Tele Elx (1080p)
@@ -1798,13 +1530,13 @@ https://streaming007.gestec-video.com/hls/artequatreTVA.m3u8
 #EXTINF:0 group-title="SPANISH" ,TV3 (1080p) [Geo-blocked]
 https://directes-tv-cat.3catdirectes.cat/live-origin/tv3-hls/master.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="TV3.es@SD" ,TV3 (1080p) [Geo-blocked]
-https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="TV3.es@SD" ,TV3 (1080p) [Geo-blocked]
 https://directes-tv-cat.3catdirectes.cat/live-origin/tv3-hls/master.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="TV3CAT.es@SD" ,TV3CAT (1080p) [Geo-blocked]
-https://directes3-tv-es.3catdirectes.cat/live-content/tvc-hls/master.m3u8
+#EXTINF:-1 group-title="SPANISH" tvg-id="TV3.es@SD" ,TV3 (1080p) [Geo-blocked]
+https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="TV3CAT.es@SD" ,TV3CAT (1080p) [Geo-blocked]
 https://directes-tv-es.3catdirectes.cat/live-origin/tvc-hls/master.m3u8
+#EXTINF:-1 group-title="SPANISH" tvg-id="TV3CAT.es@SD" ,TV3CAT (1080p) [Geo-blocked]
+https://directes3-tv-es.3catdirectes.cat/live-content/tvc-hls/master.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="TVEInternacionalAmerica.es@SD" ,TVE Internacional America (576p) [Geo-blocked]
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="TVEInternacionalAmerica.es@HD" ,TVE Internacional America HD (1080p) [Geo-blocked]
@@ -1843,10 +1575,6 @@ https://streamingtvi.gestec-video.com/hls/unesd.m3u8
 https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="UniversTV.es@SD" ,Univers TV (720p)
 https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8
-#EXTINF:0 group-title="SPANISH" ,Urola Telebista (416p)
-https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8
-#EXTINF:-1 group-title="SPANISH" tvg-id="UrolaTelebista.es@SD" ,Urola Telebista (416p)
-https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8
 #EXTINF:-1 group-title="SPANISH" tvg-id="VevoLatino.us@SD" ,Vevo Latino (1080p)
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="SPANISH" ,Vevo Pop Spain (1080p)
@@ -1883,6 +1611,8 @@ https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 https://amg00711-zylo-amg00711c3-rakuten-es-5794.playouts.now.amagi.tv/playlist/amg00711-zylofast-frecuencianovelas-rakutenes/playlist.m3u8
 #EXTINF:154 group-title="SPORTS" ,30A Golf Kingdom
 https://30a-tv.com/feeds/vidaa/golf.m3u8
+#EXTINF:-1 group-title="SPORTS" tvg-id="A SPOR" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/a_spor.png" ,A Spor
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
 #EXTINF:0 group-title="SPORTS" ,ACCDN (1080p)
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="SPORTS" tvg-id="custom.acisporttv" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/aci_sport_tv.png" ,ACI Sport TV
@@ -1897,10 +1627,16 @@ https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
 #EXTINF:-1 group-title="SPORTS" tvg-id="AntenaSport.ro@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/antenasport.png" ,AntenaSport
 https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
+#EXTINF:-1 group-title="SPORTS" tvg-id="Arena4.hu@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/arena4.png" ,Arena4
+http://88.212.7.14/live/arena4/index.m3u8
+#EXTINF:-1 group-title="SPORTS" tvg-id="AS3SportTV.ve@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/as3_sport_tv.png" ,AS3 Sport TV
+https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 #EXTINF:0 group-title="SPORTS" ,AS3 Sport TV (1080p)
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 #EXTINF:0 group-title="SPORTS" ,ATG Live (720p)
 https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8
+#EXTINF:-1 group-title="SPORTS" tvg-id="M-Sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/aym_sports.png" ,AYM Sports
+https://aym-as.otteravision.com/aym/as/as_1080p.m3u8
 #EXTINF:0 group-title="SPORTS" ,Bahrain Sports 1
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTINF:0 group-title="SPORTS" ,Bahrain Sports 1 (720p) [Not 24/7]
@@ -1925,10 +1661,14 @@ https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playli
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 #EXTINF:0 group-title="SPORTS" ,CBS Sports HQ
 https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
+#EXTINF:-1 group-title="SPORTS" tvg-id="ClaroSports.mx@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/claro_sports.png" ,Claro Sports
+http://45.171.64.30:6060/play/a00w/index.m3u8
 #EXTINF:0 group-title="SPORTS" ,Cricket Gold
 https://d382r3rgbxdixq.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/STIRR-MuxIP-CricketGold/418.m3u8
 #EXTINF:0 group-title="SPORTS" ,Cricket Gold (1080p)
 https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
+#EXTINF:-1 group-title="SPORTS" tvg-id="CTSport.cz@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ct_sport.png" ,CT Sport
+http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
 #EXTINF:-1 group-title="SPORTS" tvg-id="DDSports.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" ,DD Sports (720p)
 https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
 #EXTINF:-1 group-title="SPORTS" tvg-id="DDSports.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" ,DD Sports SD (1080p)
@@ -1937,6 +1677,8 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/in
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 #EXTINF:0 group-title="SPORTS" ,DraftKings Network (1080p)
 https://d2obyvq5go60aw.cloudfront.net/DraftKings_Network.m3u8
+#EXTINF:-1 group-title="SPORTS" tvg-id="DSports1.sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dsports_1.png" ,DSports 1
+http://190.117.20.37:8000/play/a08d/index.m3u8
 #EXTINF:-1 group-title="SPORTS" tvg-id="ESPN.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn.png" ,ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 group-title="SPORTS" tvg-id="ESPN2.ar" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_2.png" ,ESPN 2
@@ -1987,12 +1729,12 @@ http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
 #EXTINF:0 group-title="SPORTS" ,FB TV
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
-#EXTINF:0 group-title="SPORTS" ,FIFA+
-https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
-#EXTINF:0 group-title="SPORTS" ,FIFA+
-https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
 #EXTINF:-1 group-title="SPORTS" ,FIFA+
 https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
+#EXTINF:0 group-title="SPORTS" ,FIFA+
+https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
+#EXTINF:0 group-title="SPORTS" ,FIFA+
+https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
 #EXTINF:0 group-title="SPORTS" ,FIFA+ French (720p)
 https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
 #EXTINF:0 group-title="SPORTS" ,FIFA+ German (720p)
@@ -2027,16 +1769,24 @@ https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
 https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
 #EXTINF:0 group-title="SPORTS" ,GLORY Kickboxing
 https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
+#EXTINF:-1 group-title="SPORTS" tvg-id="HBCUGOSports.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbcugo_sports.png" ,HBCU-GO Sports
+https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
 #EXTINF:0 group-title="SPORTS" ,Horse TV (720p)
 https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
 #EXTINF:0 group-title="SPORTS" ,HTSpor TV (1080p)
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 group-title="SPORTS" tvg-id="HubSports1" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hub_sports_1.png" ,Hub Sports 1
+https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148158.ts
+#EXTINF:-1 group-title="SPORTS" tvg-id="HubSports4" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hub_sports_4.png" ,Hub Sports 4
+https://rgkkw.live:443/live/1Aoen7elp5/IgMJ60tmAa/148161.ts
 #EXTINF:0 group-title="SPORTS" ,InTrouble (1080p) [Geo-blocked]
 https://amg00861-amg00861c6-rlaxx-uk-3951.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:0 group-title="SPORTS" ,ITV Deportes
 https://thm-it-roku.otteravision.com/thm/it/it.m3u8
 #EXTINF:0 group-title="SPORTS" ,Jordan Sport (1080p) [Geo-blocked]
 https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
+#EXTINF:-1 group-title="SPORTS" tvg-id="M-Sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/m_sports.png" ,M Sports
+https://cdn.rabta.stream/M-Sports/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 group-title="SPORTS" ,MadeinBO TV (1080p)
 https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
 #EXTINF:0 group-title="SPORTS" ,MMA-TV.com
@@ -2151,8 +1901,6 @@ https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadi
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/9397.ts
 #EXTINF:-1 group-title="SPORTS" tvg-id="starsports1hindi.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cr_star_sports_1_hindi.png" ,Star Sports 1 Hindi
 https://starsportshindiii.pages.dev/720p.m3u8
-#EXTINF:-1 group-title="SPORTS" tvg-id="STARSPORTS2" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_sports_2.png" ,Star Sports 2
-http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8
 #EXTINF:-1 group-title="SPORTS" tvg-id="starsportsselect1.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/live_star_sports_select_2_hd.png" ,Star Sports Select 2 HD
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts
 #EXTINF:0 group-title="SPORTS" ,Strongman (720p)
@@ -2177,8 +1925,6 @@ https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98.ts
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
 #EXTINF:0 group-title="SPORTS" ,TennisChannel 2
 https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
-#EXTINF:0 group-title="SPORTS" ,TJK TV (1080p)
-https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:0 group-title="SPORTS" ,Tour Spot TV (1280p) [Not 24/7]
 https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8
 #EXTINF:0 group-title="SPORTS" ,TR Sport
